@@ -1,35 +1,92 @@
-![logo](https://github.com/shohanur-rahman93/shohanur-rahman93/blob/main/Screenshot%202023-02-03%20115833.png)
+<h1 align="center">Assalamu Alaikum 👋, I'm Shohanur Rahaman</h1>
+<h3 align="center">Founder & CEO @ Think71 Technologies · AI Researcher · Competitive Programmer</h3>
 
-### 👨‍ About Me:
-<h3 align="center">This is Shohanur Rahman.Currenty studying in Bangladesh University Of Business And Technology(BUBT).Currently i am enrolling 4th year.I'm a self motivated and dedicated to my work.😀</h3>
-
-### 🧑‍🦰 More About Me:
-🔭 I’m currently Studying on 7th semester in the CSE department of BUBT** <img align="right" alt="Coding" width="400" src="https://media2.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"> <br><br>🌱 I’m currently learning Web Development<br><br>🌱 I’m I’m currently doing competitive programming<br><br>💬 Ask me about AnyThing<br><br>📫 How to reach me shohanur.rahman.cse.bubt@gmail.com
-
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/sohanur.rahman.sohan#3604) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/shohanur.rahman93) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/s_r_shohan93) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shohanur-rahman-286b2b233/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@s_r_shohan93) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=shohanur-rahman93&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=shohanur-rahman93&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shohanur-rahman93&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shohanur-rahman93&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=@s_r_shohan93)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 😂 Random Dev Meme
-<img src="https://random-memer.herokuapp.com/" width="512px"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+%40+Think71+Technologies;AI+Researcher+%7C+B.Sc+in+CSE+(AI+Major);Full-Stack+Engineer+(MERN);Building+a+world-class+software+company+from+Bangladesh" alt="Typing SVG" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=shohanur-rahman93&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🙋‍♂️ About Me
+
+I'm the **Founder & CEO of [Think71 Technologies Ltd](https://THINK71_WEBSITE_LINK)**, where I lead vision, strategy and technology. Together with a team of **30+ professionals**, we have delivered **100+ software projects** for clients across aviation, energy, international development and enterprise.
+
+I hold a **B.Sc. Engg. in CSE (Major in Artificial Intelligence)** from **Bangladesh University of Business and Technology (BUBT)**. My focus is on engineering quality, long-term client partnerships, and building a world-class software company from Bangladesh.
+
+- 🏢 Founder & CEO — **Think71 Technologies Ltd**
+- 🧠 AI Researcher — brain tumor detection & identification (**99.97% accuracy**)
+- 💻 Full-stack engineer — MERN, Next.js
+- 🏆 Competitive programmer
+- 💬 Ask me about **software engineering, AI, MERN, building a tech business**
+- 📫 Reach me: **shohanur.rahman.cse.bubt@gmail.com**
+
+---
+
+## 🔬 Featured Research
+
+**AI-Based Brain Tumor Detection & Identification** — *Co-Lead, Capstone Research @ BUBT*
+Co-led a team research project applying deep learning to detect and identify brain tumors from medical images, achieving **99.97% model accuracy**.
+[📄 Paper](#) · [💻 Code](#)
+
+---
+
+## 💼 Experience & Leadership
+
+| Role | Organization | Duration |
+|---|---|---|
+| **Founder & CEO** | Think71 Technologies Ltd | Jan 2026 – Present |
+| **Student Researcher (AI)** | Bangladesh University of Business & Technology | Jan 2024 – Oct 2025 |
+| **Software Developer Intern** | CodeAlpha · India (Remote) | Jun – Sep 2024 |
+| **Associate Intern, Software Engineering** | NeoDocto Inc · New York, USA (Remote) | Feb – Apr 2024 |
+| **E-learning Developer (MERN Stack)** | Programming Hero · Dhaka (Remote) | Jan – Jul 2023 |
+| **President** | Protyoy Samajkalyan Sangha, Narendrapur | 2020 – 2023 |
+
+---
+
+## 🚀 Ventures I Founded
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Think71_Technologies_Ltd-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Edeal_Express-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SAF_Agro_Tech_Farm-6B8E23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SAF_Engineering_&_Construction-8B4513?style=for-the-badge" />
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,python,pytorch,tensorflow,cpp,git,github&perline=15" />
+</p>
+
+---
+
+## 🏆 Competitive Programming
+
+<p align="left">
+  <a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://leetcode.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.codechef.com/users/YOUR_HANDLE"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shohanur-rahman93&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shohanur-rahman93&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://THINK71_WEBSITE_LINK"><img src="https://img.shields.io/badge/Think71-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/shohanur-rahman93"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:shohanur.rahman.cse.bubt@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.facebook.com/shohanur.rahman93"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.youtube.com/channel/UCW7fO1FVx8_c9V4KT1IRg3A"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+</p>
