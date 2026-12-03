@@ -9,11 +9,11 @@
 
 ## 🙋‍♂️ About Me
 
-I'm the **Founder & CEO of [Think71 Technologies Ltd](https://THINK71_WEBSITE_LINK)**, where I lead vision, strategy and technology. Together with a team of **30+ professionals**, we have delivered **100+ software projects** for clients across aviation, energy, international development and enterprise.
+I'm the **Founder & CEO of [Think71 Technologies](https://think71tech.com)**, where I lead vision, strategy and technology. Together with a team of **30+ professionals**, we have delivered **100+ software projects** for clients across aviation, energy, international development and enterprise.
 
 I hold a **B.Sc. Engg. in CSE (Major in Artificial Intelligence)** from **Bangladesh University of Business and Technology (BUBT)**. My focus is on engineering quality, long-term client partnerships, and building a world-class software company from Bangladesh.
 
-- 🏢 Founder & CEO — **Think71 Technologies Ltd**
+- 🏢 Founder & CEO — **Think71 Technologies**
 - 🧠 AI Researcher — brain tumor detection & identification (**99.97% accuracy**)
 - 💻 Full-stack engineer — MERN, Next.js
 - 🏆 Competitive programmer
@@ -34,7 +34,7 @@ Co-led a team research project applying deep learning to detect and identify bra
 
 | Role | Organization | Duration |
 |---|---|---|
-| **Founder & CEO** | Think71 Technologies Ltd | Jan 2026 – Present |
+| **Founder & CEO** | Think71 Technologies | Jan 2026 – Present |
 | **Student Researcher (AI)** | Bangladesh University of Business & Technology | Jan 2024 – Oct 2025 |
 | **Software Developer Intern** | CodeAlpha · India (Remote) | Jun – Sep 2024 |
 | **Associate Intern, Software Engineering** | NeoDocto Inc · New York, USA (Remote) | Feb – Apr 2024 |
@@ -84,7 +84,7 @@ Co-led a team research project applying deep learning to detect and identify bra
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://THINK71_WEBSITE_LINK"><img src="https://img.shields.io/badge/Think71-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://think71tech.com"><img src="https://img.shields.io/badge/Think71-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shohanur-rahman93"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:shohanur.rahman.cse.bubt@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.facebook.com/shohanur.rahman93"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
